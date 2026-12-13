@@ -12,4 +12,5 @@ DerivedData/
 # XcodeGen generates the project; keep only project.yml in source control.
 .gitignore
 node_modules
-config.bat
+.env
+.env.*
